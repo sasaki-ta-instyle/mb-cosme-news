@@ -1,34 +1,4 @@
 {
-  "841b9649a6ae8046": {
-    "firstSeenAt": "2026-09-07T00:51:48.746Z",
-    "sources": [
-      "wwd"
-    ]
-  },
-  "34a05f72a890599a": {
-    "firstSeenAt": "2026-09-07T00:51:48.746Z",
-    "sources": [
-      "prtimes"
-    ]
-  },
-  "1aea130e2d99f770": {
-    "firstSeenAt": "2026-09-07T00:51:48.746Z",
-    "sources": [
-      "syogyo"
-    ]
-  },
-  "eeb183a398daf5ec": {
-    "firstSeenAt": "2026-09-07T00:51:48.746Z",
-    "sources": [
-      "syogyo"
-    ]
-  },
-  "5e6d37fe6d7aad53": {
-    "firstSeenAt": "2026-09-07T00:51:48.746Z",
-    "sources": [
-      "prtimes"
-    ]
-  },
   "421a105feb02feb1": {
     "firstSeenAt": "2026-09-08T00:52:51.558Z",
     "sources": [
@@ -1765,6 +1735,36 @@
   },
   "4c093f54e35b1a8e": {
     "firstSeenAt": "2026-12-04T00:53:49.904Z",
+    "sources": [
+      "fashionsnap"
+    ]
+  },
+  "40b064d55317a32f": {
+    "firstSeenAt": "2026-12-07T00:52:01.901Z",
+    "sources": [
+      "syogyo"
+    ]
+  },
+  "158e5fc47b5a8171": {
+    "firstSeenAt": "2026-12-07T00:52:01.901Z",
+    "sources": [
+      "syogyo"
+    ]
+  },
+  "6b2f2971ec9d647e": {
+    "firstSeenAt": "2026-12-07T00:52:01.901Z",
+    "sources": [
+      "prtimes"
+    ]
+  },
+  "7a8a42f815bea1b7": {
+    "firstSeenAt": "2026-12-07T00:52:01.901Z",
+    "sources": [
+      "biteki"
+    ]
+  },
+  "4aa802a9c8e4f8ff": {
+    "firstSeenAt": "2026-12-07T00:52:01.901Z",
     "sources": [
       "fashionsnap"
     ]
