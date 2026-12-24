@@ -1,34 +1,4 @@
 {
-  "59b8c70c0e6df94e": {
-    "firstSeenAt": "2026-09-24T00:51:48.756Z",
-    "sources": [
-      "prtimes"
-    ]
-  },
-  "8ec340ddec709010": {
-    "firstSeenAt": "2026-09-24T00:51:48.756Z",
-    "sources": [
-      "prtimes"
-    ]
-  },
-  "644de8e799050d96": {
-    "firstSeenAt": "2026-09-24T00:51:48.756Z",
-    "sources": [
-      "syogyo"
-    ]
-  },
-  "f70202345ddf0c0d": {
-    "firstSeenAt": "2026-09-24T00:51:48.756Z",
-    "sources": [
-      "prtimes"
-    ]
-  },
-  "acd649573eb5d634": {
-    "firstSeenAt": "2026-09-24T00:51:48.756Z",
-    "sources": [
-      "prtimes"
-    ]
-  },
   "818f20b4fdb66d63": {
     "firstSeenAt": "2026-09-25T00:53:26.519Z",
     "sources": [
@@ -1857,6 +1827,36 @@
     "firstSeenAt": "2026-12-23T00:53:24.757Z",
     "sources": [
       "biteki"
+    ]
+  },
+  "fe2f3bef4c2c9a8a": {
+    "firstSeenAt": "2026-12-24T00:53:33.409Z",
+    "sources": [
+      "biteki"
+    ]
+  },
+  "af13707fd8f48177": {
+    "firstSeenAt": "2026-12-24T00:53:33.409Z",
+    "sources": [
+      "syogyo"
+    ]
+  },
+  "6fdc511879be653a": {
+    "firstSeenAt": "2026-12-24T00:53:33.409Z",
+    "sources": [
+      "syogyo"
+    ]
+  },
+  "6bbd09581e0113fd": {
+    "firstSeenAt": "2026-12-24T00:53:33.409Z",
+    "sources": [
+      "biteki"
+    ]
+  },
+  "90a2944f6823d4bc": {
+    "firstSeenAt": "2026-12-24T00:53:33.409Z",
+    "sources": [
+      "syogyo"
     ]
   }
 }
